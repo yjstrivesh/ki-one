@@ -1,3 +1,3 @@
-# Kiro One
+# Ki One
 
-Kiro One desktop client release files.
+Ki One desktop client release files.
